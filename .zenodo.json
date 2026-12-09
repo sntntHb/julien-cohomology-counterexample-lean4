@@ -1,0 +1,23 @@
+{
+  "title": "Disproof of Antoine Julien's Complexity–Cohomology Problem in All Dimensions $d \\ge 2$ (arXiv:1604.06280)",
+  "description": "Standalone pure Lean 4 (v4.36.0, Init-only, zero external imports, zero custom axioms) negative resolution of Problem 2.5.1 (Antoine Julien's Complexity–Cohomology Problem) in Open Problems and Conjectures related to the Theory of Mathematical Quasicrystals (arXiv:1604.06280, ARXM-30189).",
+  "upload_type": "software",
+  "license": "MIT",
+  "creators": [
+    {
+      "name": "Takeyama, Keito"
+    }
+  ],
+  "keywords": [
+    "Lean 4",
+    "formal verification",
+    "mathematics"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "arXiv:1604.06280",
+      "relation": "references",
+      "scheme": "arxiv"
+    }
+  ]
+}
