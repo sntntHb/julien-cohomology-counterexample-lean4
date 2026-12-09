@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+message: "If you use this software or formalization, please cite it as below."
+title: "Disproof of Antoine Julien's Complexity–Cohomology Problem in All Dimensions $d \ge 2$ (arXiv:1604.06280)"
+authors:
+  - family-names: Takeyama
+    given-names: Keito
+repository-code: "https://github.com/sntntHb/julien-cohomology-counterexample-lean4"
+license: MIT
+version: "1.0.0"
+date-released: "2026-12-09"
